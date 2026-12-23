@@ -1,52 +1,92 @@
 
-# SOC Lab - Wazuh and Suricata
+# SOC Lab — Wazuh + Suricata
 
-A Blue Team SOC laboratory built with Wazuh and Suricata.
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
+![Platform](https://img.shields.io/badge/Platform-Ubuntu%20%7C%20Windows-blue)
+![Security](https://img.shields.io/badge/Focus-Blue%20Team-red)
+![License](https://img.shields.io/badge/License-MIT-green)
 
-This project demonstrates security monitoring, threat detection,
-incident investigation and Linux hardening in a controlled
-virtual environment.
+## Español
 
-## Project objectives
+### Descripción
 
-- Centralize security events using Wazuh.
-- Monitor network traffic using Suricata.
-- Detect suspicious authentication activity.
-- Investigate security events and correlate evidence.
-- Apply Linux security hardening.
-- Evaluate security posture using CIS-based SCA.
+Laboratorio práctico de ciberseguridad Blue Team orientado a la monitorización de endpoints, detección de amenazas, análisis de eventos e investigaciones de seguridad.
 
-## Technologies
+El proyecto integra Wazuh como plataforma SIEM y Suricata como sistema de detección de intrusiones de red (IDS), dentro de un entorno virtualizado y aislado.
 
-- Wazuh SIEM and XDR
-- Suricata IDS
-- Ubuntu Server 24.04 LTS
-- Windows 10
-- VirtualBox
-- Linux auditd
-- Windows Event Logging
+### Tecnologías
 
-## Project documentation
+- Wazuh Manager, Indexer y Dashboard.
+- Wazuh Agent para Linux y Windows.
+- Suricata IDS.
+- Linux auditd.
+- Windows Event Logging y PowerShell Script Block Logging.
+- VirtualBox y Ubuntu Server 24.04 LTS.
 
-Technical documentation is available in the `docs/` directory.
+### Casos prácticos
 
-## Security and scope
+- Detección de intentos fallidos de autenticación SSH.
+- Monitorización de autenticaciones Windows.
+- Detección de creación de usuarios y cambios de privilegios.
+- Análisis de actividad PowerShell.
+- Monitorización de tareas programadas.
+- File Integrity Monitoring (FIM).
+- Detección de reconocimiento de puertos mediante Suricata.
+- Evaluación de seguridad mediante CIS/SCA.
+- Hardening del endpoint Linux.
 
-This laboratory is designed for defensive cybersecurity
-training in an isolated virtual environment.
+### Objetivos de aprendizaje
 
-All tests are performed on systems controlled by the
-author. No production systems or third-party networks
-are targeted.
+- Centralizar y analizar eventos de seguridad.
+- Investigar alertas y construir líneas temporales.
+- Correlacionar telemetría de host y red.
+- Crear y validar reglas de detección.
+- Aplicar medidas de hardening y evaluar su eficacia.
+- Documentar investigaciones y evidencias técnicas.
 
-## Project status
+### Documentación
 
-The laboratory deployment, detection scenarios,
-investigations and initial hardening activities have
-been completed. Documentation and final validation
-are in progress.
+Consulta [`docs/`](docs/README.md) para acceder a la arquitectura, instalación, investigaciones, hardening e informes.
 
-## Disclaimer
+### Entorno y seguridad
 
-This project is provided for educational and defensive
-cybersecurity purposes only.
+Todas las pruebas se realizan en un laboratorio virtualizado y aislado, utilizando actividad controlada y herramientas gratuitas o de código abierto.
+
+No se realizan pruebas contra sistemas de terceros.
+
+---
+
+## English
+
+### Overview
+
+Practical Blue Team cybersecurity lab focused on endpoint monitoring, threat detection, event analysis and security investigations.
+
+The project integrates Wazuh as a SIEM platform and Suricata as a network intrusion detection system (IDS) in an isolated virtualized environment.
+
+### Technologies
+
+- Wazuh Manager, Indexer and Dashboard.
+- Wazuh agents for Linux and Windows.
+- Suricata IDS.
+- Linux auditd.
+- Windows Event Logging and PowerShell Script Block Logging.
+- VirtualBox and Ubuntu Server 24.04 LTS.
+
+### Practical scenarios
+
+- SSH authentication failure detection.
+- Windows authentication monitoring.
+- Local account and privilege changes.
+- PowerShell activity analysis.
+- Scheduled task monitoring.
+- File Integrity Monitoring (FIM).
+- Network port-scan detection.
+- CIS/SCA security assessment.
+- Linux endpoint hardening.
+
+### Security and scope
+
+All tests are performed in an isolated virtual lab using controlled activity and free or open-source tools.
+
+No testing is conducted against third-party systems.
