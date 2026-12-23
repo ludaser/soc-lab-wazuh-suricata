@@ -55,3 +55,11 @@ venv/
 *.csv
 *.pcap
 *.pcapng
+
+# Additional sensitive files
+.ssh/
+*.evtx
+*.jsonl
+*.dump
+*.core
+*.iso
