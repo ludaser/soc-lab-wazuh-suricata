@@ -3,7 +3,7 @@
 
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
 ![Platform](https://img.shields.io/badge/Platform-Ubuntu%20%7C%20Windows-blue)
-![Security](https://img.shields.io/badge/Focus-Blue%20Team-red)
+![Security](https://img.shields.io/badge/Focus-Blue%20Team-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
 ## Español
