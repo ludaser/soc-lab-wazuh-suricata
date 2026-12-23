@@ -9,7 +9,7 @@
 
 ---
 
-# Español
+## Español
 
 ## 1. Descripción del proyecto
 
@@ -24,7 +24,7 @@ Todo el laboratorio se desarrolla en un entorno controlado y aislado mediante m�
 ## 2. Arquitectura y tecnologías
 
 | Componente | Función |
-|---|---|
+| --- | --- |
 | Wazuh Manager | Recepción, análisis y correlación de eventos |
 | Wazuh Dashboard | Visualización y análisis de alertas |
 | Wazuh Agent | Recopilación de eventos en los endpoints |
@@ -61,7 +61,7 @@ La infraestructura utiliza una red Host-Only para mantener las comunicaciones de
 Se han documentado las siguientes investigaciones realizadas en el laboratorio:
 
 | ID | Investigación | Documentación |
-|---|---|---|
+| --- | --- | --- |
 | 01 | Análisis de autenticaciones SSH | [Ver investigación](docs/investigations/01-ssh-authentication-analysis.md) |
 | 02 | Cambios de cuentas y privilegios en Windows | [Ver investigación](docs/investigations/02-windows-account-privilege-changes.md) |
 | 03 | Ejecución de PowerShell | [Ver investigación](docs/investigations/03-powershell-execution-analysis.md) |
@@ -160,7 +160,7 @@ El propósito del proyecto es desarrollar habilidades prácticas relacionadas co
 
 ---
 
-# English
+## English
 
 ## 1. Project Overview
 
@@ -175,7 +175,7 @@ The laboratory is deployed in a controlled and isolated virtual environment.
 ## 2. Architecture and Technologies
 
 | Component | Purpose |
-|---|---|
+| --- | --- |
 | Wazuh Manager | Event collection, analysis and correlation |
 | Wazuh Dashboard | Alert visualization and analysis |
 | Wazuh Agent | Endpoint event collection |

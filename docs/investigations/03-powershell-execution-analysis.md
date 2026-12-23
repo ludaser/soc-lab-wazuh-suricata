@@ -7,7 +7,7 @@ Investigate PowerShell script execution, including the use of the `-EncodedComma
 ## 2. Scope
 
 | Property | Value |
-|---|---|
+| --- | --- |
 | Endpoint | Windows 10 Home 22H2 |
 | Wazuh Agent ID | 001 |
 | Event ID | 4104 |

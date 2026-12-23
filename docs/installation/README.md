@@ -9,7 +9,7 @@ The environment is deployed in Oracle VirtualBox using an isolated Host-Only net
 ## 2. Lab Components
 
 | Component | Operating system | Role |
-|---|---|---|
+| --- | --- | --- |
 | SOC Server | Ubuntu Server 24.04.5 LTS | Wazuh Manager, Indexer and Dashboard |
 | Linux Endpoint | Ubuntu Server 24.04.5 LTS | Wazuh Agent, Suricata and auditd |
 | Windows Endpoint | Windows 10 Home 22H2 | Wazuh Agent and Windows event collection |
@@ -69,4 +69,3 @@ The deployment was validated through:
 ## 8. Reproducibility
 
 The configuration and validation procedures are documented as part of this portfolio. Screenshots and sanitized evidence are maintained separately in the `evidence/` directory.
-

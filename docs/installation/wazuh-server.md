@@ -11,7 +11,7 @@ The SOC server hosts the Wazuh All-in-One deployment, including:
 ## 2. Environment
 
 | Property | Value |
-|---|---|
+| --- | --- |
 | Operating system | Ubuntu Server 24.04.5 LTS |
 | Wazuh version | 4.14.11 |
 | Deployment type | All-in-One |

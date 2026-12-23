@@ -7,7 +7,7 @@ Investigate network activity detected by Suricata and forwarded to Wazuh for cen
 ## 2. Scope
 
 | Property | Value |
-|---|---|
+| --- | --- |
 | Monitored endpoint | Ubuntu Server 24.04.5 LTS |
 | Wazuh Agent ID | 002 |
 | Network interface | `enp0s8` |

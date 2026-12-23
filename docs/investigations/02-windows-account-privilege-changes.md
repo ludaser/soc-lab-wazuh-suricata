@@ -7,7 +7,7 @@ Investigate the creation of a local Windows user account and its subsequent addi
 ## 2. Scope
 
 | Property | Value |
-|---|---|
+| --- | --- |
 | Endpoint | Windows 10 Home 22H2 |
 | Wazuh Agent ID | 001 |
 | Account created | soclab_admin_test |
@@ -21,7 +21,7 @@ The activity was performed intentionally as part of the controlled laboratory sc
 Two relevant Windows Security events were identified:
 
 | Event ID | Description | Wazuh rule | Level |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | 4720 | User account created | 60109 | 8 |
 | 4732 | Member added to a security-enabled local group | 60154 | 12 |
 

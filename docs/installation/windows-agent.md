@@ -9,7 +9,7 @@ Its purpose is to collect Windows security events and PowerShell telemetry and f
 ## 2. Environment
 
 | Property | Value |
-|---|---|
+| --- | --- |
 | Operating system | Windows 10 Home 22H2 |
 | Architecture | 64-bit |
 | Wazuh Agent ID | 001 |

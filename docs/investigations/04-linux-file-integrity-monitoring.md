@@ -7,7 +7,7 @@ Investigate the creation and subsequent modification of a monitored file on the 
 ## 2. Scope
 
 | Property | Value |
-|---|---|
+| --- | --- |
 | Endpoint | Ubuntu Server 24.04.5 LTS |
 | Wazuh Agent ID | 002 |
 | Monitored file | `/home/socadmin/portfolio-fim/archivo-prueba.txt` |
@@ -20,7 +20,7 @@ The file operations were performed intentionally as part of the laboratory scena
 Wazuh recorded three relevant events:
 
 | Date and time | Event | Wazuh rule | Level |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | 2026-12-22 17:45:05 | File added | 554 | 5 |
 | 2026-12-22 17:51:32 | File modified | 550 | 7 |
 | 2026-12-22 18:04:53 | File modified | 550 | 7 |

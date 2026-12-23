@@ -9,7 +9,7 @@ The assessment was performed using Wazuh Security Configuration Assessment (SCA)
 ## 2. Assessment Scope
 
 | Property | Value |
-|---|---|
+| --- | --- |
 | Endpoint | Ubuntu Server 24.04.5 LTS |
 | Wazuh Agent ID | 002 |
 | Policy | CIS Ubuntu Linux 24.04 LTS Benchmark v1.0.0 |
@@ -20,7 +20,7 @@ The assessment was performed using Wazuh Security Configuration Assessment (SCA)
 The initial assessment produced the following results:
 
 | Status | Controls |
-|---|---:|
+| --- | ---: |
 | Passed | 115 |
 | Failed | 147 |
 | Not applicable | 17 |
@@ -33,7 +33,7 @@ This baseline identified configuration weaknesses and provided a reference for s
 The latest assessment, completed on December 23, 2026, produced:
 
 | Status | Controls |
-|---|---:|
+| --- | ---: |
 | Passed | 124 |
 | Failed | 144 |
 | Not applicable | 11 |
@@ -46,7 +46,7 @@ The number of passed controls increased by nine, while failed controls decreased
 ## 5. Comparison
 
 | Metric | Initial | Final | Difference |
-|---|---:|---:|---:|
+| --- | ---: | ---: | ---: |
 | Passed | 115 | 124 | +9 |
 | Failed | 147 | 144 | -3 |
 | Not applicable | 17 | 11 | -6 |

@@ -28,7 +28,7 @@ See [Architecture Documentation](../architecture/README.md).
 Five security investigation scenarios were documented:
 
 | Investigation | Main capability | Result |
-|---|---|---|
+| --- | --- | --- |
 | SSH authentication | Linux authentication monitoring | Failed and successful logins detected |
 | Windows account changes | Identity and privilege monitoring | Account creation and administrator-group change detected |
 | PowerShell | Script Block Logging | Event 4104 detected and analyzed |
@@ -57,7 +57,7 @@ The Wazuh Agent and Suricata services remained operational after the hardening c
 The endpoint was assessed using the CIS Ubuntu Linux 24.04 LTS Benchmark v1.0.0.
 
 | Metric | Initial | Final |
-|---|---:|---:|
+| --- | ---: | ---: |
 | Passed | 115 | 124 |
 | Failed | 147 | 144 |
 | Not applicable | 17 | 11 |

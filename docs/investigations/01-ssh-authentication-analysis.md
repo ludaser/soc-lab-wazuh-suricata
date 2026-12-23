@@ -7,7 +7,7 @@ Investigate repeated failed SSH authentication attempts followed by a successful
 ## 2. Scope
 
 | Property | Value |
-|---|---|
+| --- | --- |
 | Monitored endpoint | Ubuntu Server 24.04.5 LTS |
 | Wazuh Agent ID | 002 |
 | Source IP | 192.168.56.1 |

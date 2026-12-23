@@ -9,7 +9,7 @@ It provides host-based security telemetry through auditd and network security mo
 ## 2. Environment
 
 | Property | Value |
-|---|---|
+| --- | --- |
 | Operating system | Ubuntu Server 24.04.5 LTS |
 | Wazuh Agent | 4.14.12 |
 | Suricata | 7.0.3 |
