@@ -1,0 +1,57 @@
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+authorized_keys
+
+# Logs and runtime data
+*.log
+*.log.*
+logs/
+alerts.json
+archives.json
+eve.json
+
+# Virtual machines and disk images
+*.vdi
+*.vmdk
+*.vhd
+*.vhdx
+*.ova
+*.ovf
+*.qcow2
+
+# Backups and temporary files
+*.bak
+*.backup
+*.old
+*.tmp
+*.swp
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors and IDEs
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Exported data
+*.csv
+*.pcap
+*.pcapng
