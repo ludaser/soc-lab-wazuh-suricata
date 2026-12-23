@@ -25,4 +25,4 @@ VirtualBox NAT interfaces provide separate network connectivity.
 
 ## Architecture diagram
 
-![SOC Lab Architecture](soc-lab-architecture.png)
+![SOC Lab Architecture](soc-lab-architecture.jpg)
